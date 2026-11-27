@@ -1,0 +1,965 @@
+{
+  "_note": "Hand-curated catalogue. Links are not checked live; the recommender also returns deterministic search links. Tags are lower-case O*NET descriptor names or topic words.",
+  "items": [
+    {
+      "type": "course",
+      "title": "CS50: Introduction to Computer Science",
+      "provider": "Harvard",
+      "url": "https://cs50.harvard.edu/x/",
+      "level": "beginner",
+      "tags": [
+        "programming",
+        "computers and electronics",
+        "computer science",
+        "algorithms",
+        "python",
+        "c"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Introduction to Computer Science and Programming in Python (6.0001)",
+      "provider": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+      "level": "beginner",
+      "tags": [
+        "programming",
+        "python",
+        "complex problem solving",
+        "computer science"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Kaggle Learn: Python",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/python",
+      "level": "beginner",
+      "tags": [
+        "python",
+        "programming"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Kaggle Learn: Pandas",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "level": "beginner",
+      "tags": [
+        "python",
+        "pandas",
+        "data analysis",
+        "programming"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Kaggle Learn: Intro to SQL",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "level": "beginner",
+      "tags": [
+        "sql",
+        "structured query language",
+        "databases",
+        "data analysis"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "SQLBolt: interactive SQL lessons",
+      "provider": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "level": "beginner",
+      "tags": [
+        "sql",
+        "structured query language",
+        "databases"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Kaggle Learn: Intro to Machine Learning",
+      "provider": "Kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "level": "beginner",
+      "tags": [
+        "machine learning",
+        "python",
+        "data science",
+        "programming"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Machine Learning Crash Course",
+      "provider": "Google",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "level": "intermediate",
+      "tags": [
+        "machine learning",
+        "mathematics",
+        "programming",
+        "data science"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Statistics and probability",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "level": "beginner",
+      "tags": [
+        "mathematics",
+        "statistics",
+        "probability",
+        "data analysis"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Algebra",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/math/algebra",
+      "level": "beginner",
+      "tags": [
+        "mathematics",
+        "algebra"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Linear algebra",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/math/linear-algebra",
+      "level": "intermediate",
+      "tags": [
+        "mathematics",
+        "linear algebra",
+        "machine learning"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Essence of linear algebra",
+      "provider": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/topics/linear-algebra",
+      "level": "intermediate",
+      "tags": [
+        "mathematics",
+        "linear algebra",
+        "machine learning"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Computer science",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/computing/computer-science",
+      "level": "beginner",
+      "tags": [
+        "computers and electronics",
+        "programming",
+        "algorithms",
+        "computer science"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "freeCodeCamp curriculum",
+      "provider": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn",
+      "level": "beginner",
+      "tags": [
+        "programming",
+        "javascript",
+        "web development",
+        "computers and electronics"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Automate the Boring Stuff with Python",
+      "provider": "Al Sweigart",
+      "url": "https://automatetheboringstuff.com/",
+      "level": "beginner",
+      "tags": [
+        "python",
+        "programming",
+        "troubleshooting"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Pro Git (free book)",
+      "provider": "Git",
+      "url": "https://git-scm.com/book/en/v2",
+      "level": "beginner",
+      "tags": [
+        "git",
+        "version control",
+        "programming"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "R for Data Science (free book)",
+      "provider": "Hadley Wickham et al.",
+      "url": "https://r4ds.hadley.nz/",
+      "level": "beginner",
+      "tags": [
+        "r",
+        "statistics",
+        "data analysis",
+        "mathematics"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Docker: Get started",
+      "provider": "Docker docs",
+      "url": "https://docs.docker.com/get-started/",
+      "level": "beginner",
+      "tags": [
+        "docker",
+        "containers",
+        "computers and electronics",
+        "troubleshooting"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "AWS Skill Builder",
+      "provider": "Amazon Web Services",
+      "url": "https://skillbuilder.aws/",
+      "level": "beginner",
+      "tags": [
+        "amazon web services aws software",
+        "amazon web services aws",
+        "aws",
+        "cloud",
+        "computers and electronics"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Microsoft Learn training",
+      "provider": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/training/",
+      "level": "beginner",
+      "tags": [
+        "microsoft excel",
+        "microsoft azure software",
+        "azure",
+        "power bi",
+        "microsoft office",
+        "computers and electronics"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Learning How to Learn",
+      "provider": "Coursera",
+      "url": "https://www.coursera.org/learn/learning-how-to-learn",
+      "level": "beginner",
+      "tags": [
+        "active learning",
+        "time management",
+        "learning strategies"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Technical Writing courses",
+      "provider": "Google",
+      "url": "https://developers.google.com/tech-writing",
+      "level": "beginner",
+      "tags": [
+        "writing",
+        "technical writing",
+        "english language",
+        "documentation"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Purdue Online Writing Lab",
+      "provider": "Purdue University",
+      "url": "https://owl.purdue.edu/owl/purdue_owl.html",
+      "level": "beginner",
+      "tags": [
+        "writing",
+        "english language",
+        "grammar",
+        "reading comprehension"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Toastmasters International clubs",
+      "provider": "Toastmasters",
+      "url": "https://www.toastmasters.org/",
+      "level": "beginner",
+      "tags": [
+        "speaking",
+        "public speaking",
+        "persuasion",
+        "instructing"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Economics and finance",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/economics-finance-domain",
+      "level": "beginner",
+      "tags": [
+        "economics and accounting",
+        "economics",
+        "management of financial resources",
+        "accounting"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Biology",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/biology",
+      "level": "beginner",
+      "tags": [
+        "biology",
+        "science"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Chemistry",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/chemistry",
+      "level": "beginner",
+      "tags": [
+        "chemistry",
+        "science"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Physics",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/physics",
+      "level": "beginner",
+      "tags": [
+        "physics",
+        "science",
+        "engineering and technology"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "NPTEL online courses",
+      "provider": "IITs and IISc",
+      "url": "https://nptel.ac.in/",
+      "level": "intermediate",
+      "tags": [
+        "engineering and technology",
+        "computers and electronics",
+        "mathematics",
+        "mechanical",
+        "telecommunications",
+        "design"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "HubSpot Academy",
+      "provider": "HubSpot",
+      "url": "https://academy.hubspot.com/",
+      "level": "beginner",
+      "tags": [
+        "sales and marketing",
+        "marketing",
+        "sales",
+        "customer service",
+        "customer and personal service"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Interaction Design Foundation",
+      "provider": "IxDF",
+      "url": "https://www.interaction-design.org/",
+      "level": "beginner",
+      "tags": [
+        "design",
+        "ux design",
+        "technology design",
+        "psychology"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "OSHA training resources",
+      "provider": "U.S. OSHA",
+      "url": "https://www.osha.gov/training",
+      "level": "beginner",
+      "tags": [
+        "public safety and security",
+        "production and processing",
+        "mechanical",
+        "quality control analysis"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "AWS Certified Cloud Practitioner",
+      "provider": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "level": "beginner",
+      "tags": [
+        "amazon web services aws software",
+        "amazon web services aws",
+        "aws",
+        "cloud",
+        "computers and electronics"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Microsoft Azure Fundamentals (AZ-900)",
+      "provider": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+      "level": "beginner",
+      "tags": [
+        "microsoft azure software",
+        "azure",
+        "cloud",
+        "computers and electronics"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Microsoft Power BI Data Analyst (PL-300)",
+      "provider": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+      "level": "intermediate",
+      "tags": [
+        "power bi",
+        "data analysis",
+        "microsoft excel",
+        "data visualization",
+        "sql"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Google Data Analytics Professional Certificate",
+      "provider": "Google on Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "level": "beginner",
+      "tags": [
+        "data analysis",
+        "sql",
+        "structured query language",
+        "tableau",
+        "r",
+        "statistics",
+        "mathematics"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Google Project Management Certificate",
+      "provider": "Google on Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-project-management",
+      "level": "beginner",
+      "tags": [
+        "administration and management",
+        "time management",
+        "coordination",
+        "management of personnel resources"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Google IT Support Professional Certificate",
+      "provider": "Google on Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-it-support",
+      "level": "beginner",
+      "tags": [
+        "computers and electronics",
+        "troubleshooting",
+        "customer service",
+        "service orientation"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "CompTIA Security+",
+      "provider": "CompTIA",
+      "url": "https://www.comptia.org/certifications/security",
+      "level": "intermediate",
+      "tags": [
+        "computers and electronics",
+        "telecommunications",
+        "troubleshooting",
+        "systems analysis"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Cisco Certified Network Associate (CCNA)",
+      "provider": "Cisco",
+      "url": "https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/associate/ccna.html",
+      "level": "intermediate",
+      "tags": [
+        "telecommunications",
+        "computers and electronics",
+        "troubleshooting",
+        "systems analysis"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Professional Scrum Master I (PSM I)",
+      "provider": "Scrum.org",
+      "url": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
+      "level": "intermediate",
+      "tags": [
+        "administration and management",
+        "coordination",
+        "management of personnel resources",
+        "time management"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Project Management Professional (PMP)",
+      "provider": "PMI",
+      "url": "https://www.pmi.org/certifications/project-management-pmp",
+      "level": "advanced",
+      "tags": [
+        "administration and management",
+        "management of personnel resources",
+        "management of financial resources",
+        "coordination"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Data-analysis portfolio: clean a public dataset, answer 3 questions, publish the notebook",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "python",
+        "pandas",
+        "data analysis",
+        "statistics",
+        "mathematics",
+        "critical thinking",
+        "writing"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "SQL analytics: design a schema, load CSVs, write 10 business queries",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "sql",
+        "structured query language",
+        "databases",
+        "systems analysis"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Dashboard from open data (Tableau Public or Power BI)",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "tableau",
+        "power bi",
+        "data visualization",
+        "data analysis"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Train and evaluate a classifier on a public dataset; report accuracy and errors",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "intermediate",
+      "tags": [
+        "machine learning",
+        "python",
+        "statistics",
+        "mathematics",
+        "programming"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Build and deploy a small REST API with tests",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "intermediate",
+      "tags": [
+        "programming",
+        "python",
+        "computers and electronics",
+        "quality control analysis",
+        "systems analysis",
+        "troubleshooting"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Fix a documented bug in an open-source project and submit a pull request",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "intermediate",
+      "tags": [
+        "programming",
+        "git",
+        "writing",
+        "active learning",
+        "troubleshooting"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Containerise an app with Docker and deploy it to a free host",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "intermediate",
+      "tags": [
+        "docker",
+        "containers",
+        "computers and electronics",
+        "troubleshooting",
+        "cloud"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Write a three-post technical blog series explaining something you learned",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "writing",
+        "english language",
+        "instructing",
+        "technical writing"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Give a 10-minute talk in a class, club or meetup",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "speaking",
+        "public speaking",
+        "persuasion",
+        "instructing"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Run a two-week sprint project with a small team using GitHub Projects or Jira",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "intermediate",
+      "tags": [
+        "administration and management",
+        "coordination",
+        "time management",
+        "management of personnel resources",
+        "atlassian jira"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Volunteer-tutor a small group for a term",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "instructing",
+        "education and training",
+        "active listening",
+        "speaking",
+        "service orientation"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Build a household or club budget model in a spreadsheet",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "management of financial resources",
+        "economics and accounting",
+        "mathematics",
+        "microsoft excel"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Run five user interviews and write up the findings",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "beginner",
+      "tags": [
+        "active listening",
+        "psychology",
+        "writing",
+        "systems analysis",
+        "customer and personal service"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Design a clickable prototype and test it with five users",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "intermediate",
+      "tags": [
+        "design",
+        "technology design",
+        "ux design",
+        "psychology"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Khan Academy: US government and civics",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/humanities/us-government-and-civics",
+      "level": "beginner",
+      "tags": [
+        "law and government",
+        "government",
+        "civics"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Crash Course World History",
+      "provider": "CrashCourse",
+      "url": "https://www.youtube.com/playlist?list=PLBDA2E52FB1EF80C9",
+      "level": "beginner",
+      "tags": [
+        "history and archeology",
+        "history"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Philosophize This!",
+      "provider": "Stephen West",
+      "url": "https://philosophizethis.org/",
+      "level": "beginner",
+      "tags": [
+        "philosophy and theology",
+        "philosophy"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Duolingo",
+      "provider": "Duolingo",
+      "url": "https://www.duolingo.com/",
+      "level": "beginner",
+      "tags": [
+        "foreign language",
+        "language learning"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Khan Academy: Art history",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/humanities/art-history",
+      "level": "beginner",
+      "tags": [
+        "fine arts",
+        "art history"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Geographic Information Systems (GIS) specialization",
+      "provider": "UC Davis via Coursera",
+      "url": "https://www.coursera.org/specializations/gis",
+      "level": "intermediate",
+      "tags": [
+        "geography",
+        "gis",
+        "maps"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Khan Academy: Health and medicine",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/health-and-medicine",
+      "level": "beginner",
+      "tags": [
+        "medicine and dentistry",
+        "medicine",
+        "anatomy"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Psychological First Aid",
+      "provider": "Johns Hopkins via Coursera",
+      "url": "https://www.coursera.org/learn/psychological-first-aid",
+      "level": "beginner",
+      "tags": [
+        "therapy and counseling",
+        "counseling",
+        "mental health support"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Crash Course Sociology",
+      "provider": "CrashCourse",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtMJ-AfB_7J1538YKWkZAnGA",
+      "level": "beginner",
+      "tags": [
+        "sociology and anthropology",
+        "sociology"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "OSHA 10-hour construction outreach training",
+      "provider": "OSHA",
+      "url": "https://www.osha.gov/training/outreach/construction",
+      "level": "beginner",
+      "tags": [
+        "building and construction",
+        "construction",
+        "safety"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "ServSafe Food Handler",
+      "provider": "ServSafe",
+      "url": "https://www.servsafe.com/ServSafe-Food-Handler",
+      "level": "beginner",
+      "tags": [
+        "food production",
+        "food safety"
+      ]
+    },
+    {
+      "type": "certification",
+      "title": "Google Project Management certificate",
+      "provider": "Google via Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-project-management",
+      "level": "beginner",
+      "tags": [
+        "administrative",
+        "project management",
+        "office administration"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Fundamentals of digital marketing",
+      "provider": "Google Digital Garage",
+      "url": "https://learndigital.withgoogle.com/digitalgarage/course/digital-marketing",
+      "level": "beginner",
+      "tags": [
+        "communications and media",
+        "marketing",
+        "media"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Supply Chain Management specialization",
+      "provider": "Rutgers via Coursera",
+      "url": "https://www.coursera.org/specializations/supply-chain-management",
+      "level": "intermediate",
+      "tags": [
+        "transportation",
+        "logistics",
+        "supply chain"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Social Psychology",
+      "provider": "Wesleyan via Coursera",
+      "url": "https://www.coursera.org/learn/social-psychology",
+      "level": "beginner",
+      "tags": [
+        "social perceptiveness",
+        "social psychology"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Model Thinking",
+      "provider": "University of Michigan via Coursera",
+      "url": "https://www.coursera.org/learn/model-thinking",
+      "level": "intermediate",
+      "tags": [
+        "judgment and decision making",
+        "decision making",
+        "systems evaluation"
+      ]
+    },
+    {
+      "type": "course",
+      "title": "Operations Management",
+      "provider": "Wharton via Coursera",
+      "url": "https://www.coursera.org/learn/wharton-operations",
+      "level": "intermediate",
+      "tags": [
+        "operations analysis",
+        "operations management",
+        "systems evaluation"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Run a weekly metrics review for something you own and write down what changed",
+      "provider": "Self-directed",
+      "url": "",
+      "level": "intermediate",
+      "tags": [
+        "monitoring",
+        "operations monitoring"
+      ]
+    },
+    {
+      "type": "project",
+      "title": "Fix a broken appliance or device using a repair guide, then document the steps",
+      "provider": "iFixit",
+      "url": "https://www.ifixit.com/Guide",
+      "level": "beginner",
+      "tags": [
+        "repairing",
+        "equipment maintenance",
+        "installation",
+        "equipment selection",
+        "operation and control",
+        "operation monitoring"
+      ]
+    }
+  ]
+}

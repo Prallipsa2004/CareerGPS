@@ -1,0 +1,68 @@
+{
+  "areas": [
+    {
+      "id": "knowledge-math", "feature": "knowledge:Mathematics", "label": "Mathematics (knowledge)",
+      "questions": [
+        {"id": "km1", "difficulty": "easy", "text": "What is 15% of 200?", "options": ["20", "30", "15", "45"], "answer": 1},
+        {"id": "km2", "difficulty": "medium", "text": "Solve for x: 2x + 7 = 31.", "options": ["10", "14", "12", "19"], "answer": 2},
+        {"id": "km3", "difficulty": "hard", "text": "A fair six-sided die is rolled twice. What is the probability that the sum is 8?", "options": ["1/6", "1/9", "7/36", "5/36"], "answer": 3}
+      ]
+    },
+    {
+      "id": "skill-math", "feature": "essential:Mathematics", "label": "Applying mathematics (skill)",
+      "questions": [
+        {"id": "sm1", "difficulty": "easy", "text": "A shirt costs $40 after a 20% discount. What was the original price?", "options": ["$48", "$52", "$60", "$50"], "answer": 3},
+        {"id": "sm2", "difficulty": "medium", "text": "A train travels 180 km in 2.5 hours. What is its average speed?", "options": ["72 km/h", "60 km/h", "70 km/h", "75 km/h"], "answer": 0},
+        {"id": "sm3", "difficulty": "hard", "text": "1000 is invested at 10% interest per year, compounded annually. What is it worth after 2 years?", "options": ["1200", "1100", "1220", "1210"], "answer": 3}
+      ]
+    },
+    {
+      "id": "knowledge-computers", "feature": "knowledge:Computers and Electronics", "label": "Computers and electronics",
+      "questions": [
+        {"id": "kc1", "difficulty": "easy", "text": "What does RAM stand for?", "options": ["Random Access Memory", "Read Applied Memory", "Rapid Array Module", "Remote Access Machine"], "answer": 0},
+        {"id": "kc2", "difficulty": "medium", "text": "Which of these loses its contents when the power is switched off?", "options": ["SSD", "Hard disk drive", "USB flash drive", "RAM"], "answer": 3},
+        {"id": "kc3", "difficulty": "hard", "text": "What is the main job of a network router?", "options": ["Store web pages for faster loading", "Forward data packets between networks", "Convert analog audio to digital", "Encrypt files on a disk"], "answer": 1}
+      ]
+    },
+    {
+      "id": "skill-programming", "feature": "transfer:Programming", "label": "Programming",
+      "questions": [
+        {"id": "sp1", "difficulty": "easy", "text": "In Python, what does print(len([1, 2, 3])) display?", "options": ["2", "3", "4", "[1, 2, 3]"], "answer": 1},
+        {"id": "sp2", "difficulty": "medium", "text": "What is the worst-case time complexity of binary search on a sorted array of n items?", "options": ["O(n)", "O(1)", "O(log n)", "O(n log n)"], "answer": 2},
+        {"id": "sp3", "difficulty": "hard", "text": "In Python: a = [1, 2]; b = a; b.append(3); print(a). What is printed?", "options": ["[1, 2]", "[1, 2, 3]", "[3]", "An error"], "answer": 1}
+      ]
+    },
+    {
+      "id": "skill-writing", "feature": "essential:Writing", "label": "Writing",
+      "questions": [
+        {"id": "sw1", "difficulty": "easy", "text": "Which sentence is correct?", "options": ["Their going to the store.", "There going to the store.", "They're going to the store.", "Theyre going to the store."], "answer": 2},
+        {"id": "sw2", "difficulty": "medium", "text": "Which is the most concise rewrite of: 'Due to the fact that it was raining, we stayed home.'?", "options": ["Because it was raining, we stayed home.", "On account of the fact of rain, we stayed home.", "It was raining, which is why it was that we stayed home.", "We stayed home due to the fact of the rain."], "answer": 0},
+        {"id": "sw3", "difficulty": "hard", "text": "Which sentence contains a dangling modifier?", "options": ["Walking down the street, I saw a bright rainbow.", "Walking down the street, the trees looked beautiful.", "As I walked down the street, the trees looked beautiful.", "The trees looked beautiful as we walked down the street."], "answer": 1}
+      ]
+    },
+    {
+      "id": "knowledge-english", "feature": "knowledge:English Language", "label": "English language",
+      "questions": [
+        {"id": "ke1", "difficulty": "easy", "text": "What is the plural of 'child'?", "options": ["Childs", "Childes", "Children", "Childrens"], "answer": 2},
+        {"id": "ke2", "difficulty": "medium", "text": "Which word is closest in meaning to 'ubiquitous'?", "options": ["Rare", "Widespread", "Hidden", "Ancient"], "answer": 1},
+        {"id": "ke3", "difficulty": "hard", "text": "'If she had known, she would have gone.' This sentence is an example of which conditional?", "options": ["Zero conditional", "First conditional", "Second conditional", "Third conditional"], "answer": 3}
+      ]
+    },
+    {
+      "id": "skill-critical", "feature": "essential:Critical Thinking", "label": "Critical thinking",
+      "questions": [
+        {"id": "ct1", "difficulty": "easy", "text": "All birds have feathers. A sparrow is a bird. What necessarily follows?", "options": ["A sparrow can fly long distances", "A sparrow has feathers", "All feathered animals are birds", "A sparrow lives in trees"], "answer": 1},
+        {"id": "ct2", "difficulty": "medium", "text": "Ice cream sales and drowning incidents both rise in summer, so ice cream must cause drowning. What is the flaw?", "options": ["Treats correlation as causation and ignores a common cause (hot weather)", "The sample is too large", "Ice cream is not a valid measure", "Drowning is too rare to study"], "answer": 0},
+        {"id": "ct3", "difficulty": "hard", "text": "A study of 20 volunteers who chose to take a supplement reports improved memory. What is the strongest criticism?", "options": ["Memory cannot be measured", "Volunteers were paid too little", "The supplement may be expensive", "A tiny self-selected group with no control group cannot show the supplement caused the change"], "answer": 3}
+      ]
+    },
+    {
+      "id": "skill-reading", "feature": "essential:Reading Comprehension", "label": "Reading comprehension",
+      "questions": [
+        {"id": "rc1", "difficulty": "easy", "text": "Passage: 'Maya arrived early to set up the room, tested the projector, and arranged the chairs before anyone else came.' What can we reasonably infer about Maya?", "options": ["She dislikes meetings", "She is well prepared and reliable", "She works in sales", "She arrived late"], "answer": 1},
+        {"id": "rc2", "difficulty": "medium", "text": "Passage: 'Although the new policy reduced costs by 12%, employee turnover rose sharply, and exit interviews cited reduced flexibility.' Which is the best summary?", "options": ["The policy was a complete success", "Turnover fell after the policy", "The policy saved money but may have hurt retention", "Employees asked for more flexibility before the policy"], "answer": 2},
+        {"id": "rc3", "difficulty": "hard", "text": "Passage: 'The report does not claim that remote work raises productivity; it shows only that self-reported productivity did not fall.' Which statement does the passage support?", "options": ["Remote work raises productivity", "No decline in self-reported productivity was found, which does not prove an increase", "Productivity fell under remote work", "The report proves remote work is better"], "answer": 1}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "data_sha256": "91bc089295c90081473ca53021177a9cfa8e1fc925e1c7e38718c6a22f2bcd3f",
+  "built_at": "2026-11-24T19:46:21Z",
+  "seed": 42,
+  "role_search": {
+    "pairs": 40155,
+    "classes": 910,
+    "train": 32124,
+    "test": 8031,
+    "chosen_config": {
+      "C": 1.0,
+      "min_df": 2
+    },
+    "tuning": [
+      {
+        "C": 0.5,
+        "min_df": 1,
+        "val_top1": 0.5435756972111554,
+        "val_top5": 0.7920816733067729
+      },
+      {
+        "C": 1.0,
+        "min_df": 1,
+        "val_top1": 0.5403386454183267,
+        "val_top5": 0.7841135458167331
+      },
+      {
+        "C": 1.0,
+        "min_df": 2,
+        "val_top1": 0.5448207171314741,
+        "val_top5": 0.7741533864541833
+      }
+    ],
+    "top1": 0.5537292989665048,
+    "top5": 0.7838376291869008,
+    "top1_reachable_only": 0.5537292989665048,
+    "top5_reachable_only": 0.7838376291869008,
+    "share_test_labels_unseen_in_train": 0.0,
+    "typo_top1": 0.41837878221890173,
+    "typo_top5": 0.6636782467936745,
+    "baseline_random_top1": 0.001098901098901099,
+    "baseline_random_top5": 0.005494505494505495,
+    "baseline_1nn_top1": 0.3617233221267588,
+    "baseline_1nn_top5": 0.6982941103225003,
+    "shipped_model_bytes": 32934800,
+    "seconds": 290.0
+  },
+  "invariants": {
+    "perfect_profile_scores_1_on_all_jobs": true,
+    "empty_profile_scores_0": true,
+    "monotonicity_trials": 2000,
+    "monotonicity_violations": 0,
+    "pass_rate": 1.0
+  },
+  "uncertainty": {
+    "pairs": 200,
+    "mean_spearman_point_vs_expected_gap": 0.9955906433796627,
+    "share_of_top10_point_gaps_not_confirmed": 0.006500000000000001,
+    "mean_share_of_gaps_labelled_uncertain": 0.04908065456943752
+  },
+  "roi": {
+    "pairs": 100,
+    "budget_cap_effort_points": 20.0,
+    "expected_match": {
+      "roi_win_share": 1.0,
+      "mean_gain_pp": 1.2881679429147548,
+      "worst_pp": 0.107768005232034
+    },
+    "point_match": {
+      "roi_win_share": 0.54,
+      "mean_gain_pp": 0.8332352638244629,
+      "worst_pp": -0.7602035999298096
+    },
+    "breadth_ablation": {
+      "0.0": {
+        "mean_jobs_pushed_to_ready": 35.0,
+        "mean_target_gain_pp": 9.026573181152344,
+        "mean_nearby_job_gain_pp": 0.0
+      },
+      "0.35": {
+        "mean_jobs_pushed_to_ready": 42.766666666666666,
+        "mean_target_gain_pp": 8.349574089050293,
+        "mean_nearby_job_gain_pp": 2.7091804084678492
+      }
+    }
+  },
+  "gps": {
+    "pairs": 200,
+    "never_costlier_than_direct": true,
+    "share_at_least_10pct_cheaper": 0.535,
+    "mean_saving": 0.22239489336049484,
+    "median_saving": 0.15876503329123742,
+    "mean_stops": 1.02,
+    "multi_stop_share": 0.64,
+    "latency_ms_median": 26.56050049999692,
+    "latency_ms_p95": 34.664856500002365
+  },
+  "sensitivity": {
+    "hop_overhead x0.5": {
+      "same_route_share": 0.6166666666666667,
+      "mean_saving": 0.298647197623461
+    },
+    "hop_overhead x1.5": {
+      "same_route_share": 0.7,
+      "mean_saving": 0.16977862406369923
+    },
+    "on_the_job_allowance x0.5": {
+      "same_route_share": 0.4,
+      "mean_saving": 0.17326178341392523
+    },
+    "on_the_job_allowance x1.5": {
+      "same_route_share": 0.48333333333333334,
+      "mean_saving": 0.18571341587876908
+    },
+    "baseline_mean_saving": 0.21616586317869277
+  },
+  "resumes": {
+    "resumes": 20,
+    "family_top1": 0.9,
+    "family_top3": 1.0,
+    "chance_majority_family": 0.2,
+    "top1_misses": [
+      {
+        "label": "sales",
+        "expected_family": "41",
+        "got": "New Accounts Clerks"
+      },
+      {
+        "label": "electrician",
+        "expected_family": "47",
+        "got": "Electrical Engineers"
+      }
+    ],
+    "caveat": "resumes were written by the author in typical resume language; real resumes are noisier"
+  }
+}

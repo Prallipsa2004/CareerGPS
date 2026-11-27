@@ -1,0 +1,25 @@
+{
+  "_note": "20 short resumes written by the project author (not real people) with the expected 2-digit SOC occupation family. Written in typical resume language, so results are likely optimistic versus real resumes.",
+  "resumes": [
+    {"family": "15", "label": "software engineer", "text": "Software engineer with 4 years of experience building backend services in Java and Python, designing REST APIs, and writing unit tests. Led a migration to AWS and mentored two junior developers."},
+    {"family": "15", "label": "data analyst", "text": "Data analyst skilled in SQL, Python, Tableau and statistics. Built dashboards for sales teams and ran A/B tests to improve conversion."},
+    {"family": "15", "label": "IT support", "text": "IT support technician: troubleshot hardware and Windows issues, managed Active Directory accounts, configured routers and printers, and resolved help desk tickets for 200 users."},
+    {"family": "15", "label": "ML engineer", "text": "Machine learning engineer: trained deep learning models in PyTorch and Python, built data pipelines with Spark, deployed models with Docker, and evaluated accuracy and bias."},
+    {"family": "29", "label": "nurse", "text": "Registered nurse with 6 years on a surgical ward. Administered medications, monitored patient vitals, coordinated discharge plans, and educated patients and families."},
+    {"family": "25", "label": "teacher", "text": "High school mathematics teacher for 8 years. Designed lesson plans, graded assessments, ran an after-school tutoring program, and communicated with parents."},
+    {"family": "13", "label": "accountant", "text": "Accountant with 5 years in audit and tax. Prepared financial statements, reconciled accounts, performed audits, and used QuickBooks and Excel for reporting."},
+    {"family": "41", "label": "sales", "text": "Sales representative who exceeded quota for three years, prospected new accounts, negotiated contracts, delivered product demos, and managed customer relationships in Salesforce."},
+    {"family": "47", "label": "electrician", "text": "Journeyman electrician: installed and repaired wiring, read blueprints, followed the national electrical code, troubleshot circuits, and supervised apprentices on commercial job sites."},
+    {"family": "49", "label": "auto technician", "text": "Automotive technician: diagnosed engine faults with scan tools, performed brake and transmission repair, maintained service records, and advised customers on repairs."},
+    {"family": "11", "label": "operations manager", "text": "Operations manager with 12 years of experience: managed a team of 40, owned the department budget, set quarterly goals, hired and trained supervisors, and improved on-time delivery."},
+    {"family": "27", "label": "graphic designer", "text": "Graphic designer producing branding, posters and social media graphics with Adobe Photoshop and Illustrator; presented concepts to clients and revised designs from feedback."},
+    {"family": "23", "label": "paralegal", "text": "Paralegal supporting litigation attorneys: drafted pleadings, conducted legal research, prepared discovery documents, and managed case files and court deadlines."},
+    {"family": "53", "label": "truck driver", "text": "Commercial truck driver with a CDL: long-haul freight delivery, pre-trip vehicle inspections, logbook compliance, safe loading and unloading, and 500,000 accident-free miles."},
+    {"family": "35", "label": "cook", "text": "Line cook in a busy restaurant: prepped ingredients, cooked to order, followed food safety rules, kept the kitchen clean, and trained new kitchen staff."},
+    {"family": "17", "label": "civil engineer", "text": "Civil engineer: designed drainage and road projects using AutoCAD, prepared construction drawings, estimated quantities, and inspected sites for code compliance."},
+    {"family": "19", "label": "scientist", "text": "Research scientist in microbiology: designed experiments, ran PCR and cell culture assays, analysed data statistically, and published two papers."},
+    {"family": "43", "label": "administrative assistant", "text": "Administrative assistant: scheduled meetings, managed email and calendars, prepared reports in Excel and Word, answered phones and organised office supplies."},
+    {"family": "21", "label": "social worker", "text": "Social worker providing counselling to families in crisis, assessing client needs, connecting people to community services, and maintaining case notes."},
+    {"family": "51", "label": "machine operator", "text": "Machine operator in a manufacturing plant: set up and ran CNC machines, inspected parts for quality, followed safety procedures, and met production targets."}
+  ]
+}

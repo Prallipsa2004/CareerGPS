@@ -1,0 +1,10 @@
+services:
+  careergps:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      RATE_LIMIT_PER_MIN: "60"
+      TRUST_PROXY: "0"
+    read_only: true
+    tmpfs: [/tmp]
+    restart: unless-stopped
